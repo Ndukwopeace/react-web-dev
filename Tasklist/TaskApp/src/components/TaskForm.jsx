@@ -1,6 +1,5 @@
 import { useState } from "react";
 
-
 const taskObject = {
   id: 0,
   title: "",
@@ -17,7 +16,7 @@ export default function TaskForm(props) {
     if (task.title !== "" && task.description !== "") {
       setTasks((tasks) => [...tasks, task]);
       console.log(task);
-      setTask(taskObject)
+      setTask(taskObject);
     }
   };
   return (
@@ -28,7 +27,9 @@ export default function TaskForm(props) {
           <input
             placeholder="Insert task name"
             value={task.title}
-            onChange={(e) => setTask({ ...task, title: e.target.value , id: Math.random() })}
+            onChange={(e) =>
+              setTask({ ...task, title: e.target.value, id: Math.random() })
+            }
             type="text"
           />
         </div>
@@ -40,8 +41,12 @@ export default function TaskForm(props) {
             onChange={(e) => setTask({ ...task, description: e.target.value })}
           />
         </div>
-        <button type="submit" style={{ alignSelf: "flex-end" }}>
+        {/* <button type="submit" style={{ alignSelf: "flex-end" }}>
           {" "}
+          Add Task
+        </button> */}
+
+        <button className="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition">
           Add Task
         </button>
       </div>

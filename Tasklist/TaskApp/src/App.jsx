@@ -13,7 +13,7 @@ function App() {
     localStorage.setItem("tasks", JSON.stringify(tasks));
   }, [tasks]);
   return (
-    <div className="app-container">
+    <div className="">
       <header>
         <h1>Task Manager</h1>
       </header>
